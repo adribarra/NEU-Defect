@@ -1,0 +1,228 @@
+{
+ "classes": [
+  "crazing",
+  "inclusion",
+  "patches",
+  "pitted_surface",
+  "rolled-in_scale",
+  "scratches"
+ ],
+ "samples": {
+  "crazing_241": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999995,
+    0.0,
+    0.0,
+    6e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_242": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999998,
+    0.0,
+    0.0,
+    2e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_243": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999999,
+    0.0,
+    0.0,
+    1e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "inclusion_241": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.75076,
+    2e-06,
+    0.24289,
+    0.0,
+    0.006348
+   ]
+  },
+  "inclusion_242": {
+   "true": "inclusion",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.47352,
+    0.0,
+    0.526454,
+    0.0,
+    2.6e-05
+   ]
+  },
+  "inclusion_243": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.507041,
+    1e-06,
+    0.490566,
+    0.0,
+    0.002392
+   ]
+  },
+  "patches_241": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_242": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_243": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_241": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_242": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_243": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    4e-06,
+    0.0,
+    0.999994,
+    2e-06,
+    0.0
+   ]
+  },
+  "rolled-in_scale_241": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000216,
+    0.0,
+    0.0,
+    0.000943,
+    0.998838,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_242": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000486,
+    0.0,
+    0.0,
+    0.000448,
+    0.999065,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_243": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000211,
+    0.0,
+    0.0,
+    0.00061,
+    0.999178,
+    1e-06
+   ]
+  },
+  "scratches_241": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_242": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_243": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.001102,
+    0.0,
+    0.0,
+    0.998898
+   ]
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "crazing_241": {
+  "class_index": 0,
+  "class_name": "crazing"
+ },
+ "crazing_242": {
+  "class_index": 0,
+  "class_name": "crazing"
+ },
+ "crazing_243": {
+  "class_index": 0,
+  "class_name": "crazing"
+ },
+ "inclusion_241": {
+  "class_index": 1,
+  "class_name": "inclusion"
+ },
+ "inclusion_242": {
+  "class_index": 1,
+  "class_name": "inclusion"
+ },
+ "inclusion_243": {
+  "class_index": 1,
+  "class_name": "inclusion"
+ },
+ "patches_241": {
+  "class_index": 2,
+  "class_name": "patches"
+ },
+ "patches_242": {
+  "class_index": 2,
+  "class_name": "patches"
+ },
+ "patches_243": {
+  "class_index": 2,
+  "class_name": "patches"
+ },
+ "pitted_surface_241": {
+  "class_index": 3,
+  "class_name": "pitted_surface"
+ },
+ "pitted_surface_242": {
+  "class_index": 3,
+  "class_name": "pitted_surface"
+ },
+ "pitted_surface_243": {
+  "class_index": 3,
+  "class_name": "pitted_surface"
+ },
+ "rolled-in_scale_241": {
+  "class_index": 4,
+  "class_name": "rolled-in_scale"
+ },
+ "rolled-in_scale_242": {
+  "class_index": 4,
+  "class_name": "rolled-in_scale"
+ },
+ "rolled-in_scale_243": {
+  "class_index": 4,
+  "class_name": "rolled-in_scale"
+ },
+ "scratches_241": {
+  "class_index": 5,
+  "class_name": "scratches"
+ },
+ "scratches_242": {
+  "class_index": 5,
+  "class_name": "scratches"
+ },
+ "scratches_243": {
+  "class_index": 5,
+  "class_name": "scratches"
+ }
+}
