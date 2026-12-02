@@ -1,0 +1,4332 @@
+{
+ "classes": [
+  "crazing",
+  "inclusion",
+  "patches",
+  "pitted_surface",
+  "rolled-in_scale",
+  "scratches"
+ ],
+ "samples": {
+  "crazing_241": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999995,
+    0.0,
+    0.0,
+    6e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_242": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999998,
+    0.0,
+    0.0,
+    2e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_243": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999999,
+    0.0,
+    0.0,
+    1e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_244": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999996,
+    0.0,
+    0.0,
+    4e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_245": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999979,
+    0.0,
+    0.0,
+    2.1e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_246": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.99999,
+    0.0,
+    0.0,
+    1e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_247": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999992,
+    0.0,
+    0.0,
+    8e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_248": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999994,
+    0.0,
+    0.0,
+    6e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_249": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999964,
+    0.0,
+    0.0,
+    3.6e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_250": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999996,
+    0.0,
+    0.0,
+    4e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_251": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999905,
+    0.0,
+    0.0,
+    9.5e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_252": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999986,
+    0.0,
+    0.0,
+    1.4e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_253": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999285,
+    0.0,
+    0.0,
+    0.000714,
+    1e-06,
+    0.0
+   ]
+  },
+  "crazing_254": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999996,
+    0.0,
+    0.0,
+    4e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_255": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999983,
+    0.0,
+    0.0,
+    1.7e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_256": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999988,
+    0.0,
+    0.0,
+    1.2e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_257": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.99999,
+    0.0,
+    0.0,
+    1e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_258": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999052,
+    0.0,
+    0.0,
+    0.000948,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_259": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999713,
+    0.0,
+    0.0,
+    0.000287,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_260": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999426,
+    0.0,
+    0.0,
+    0.000574,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_261": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999926,
+    0.0,
+    0.0,
+    7.4e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_262": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.99992,
+    0.0,
+    0.0,
+    7.9e-05,
+    1e-06,
+    0.0
+   ]
+  },
+  "crazing_263": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999992,
+    0.0,
+    0.0,
+    7e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_264": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999985,
+    0.0,
+    0.0,
+    1.5e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_265": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999998,
+    0.0,
+    0.0,
+    2e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_266": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999976,
+    0.0,
+    0.0,
+    2.4e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_267": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999991,
+    0.0,
+    0.0,
+    8e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_268": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999998,
+    0.0,
+    0.0,
+    2e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_269": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.996459,
+    0.0,
+    5.3e-05,
+    0.002134,
+    0.001354,
+    0.0
+   ]
+  },
+  "crazing_270": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999996,
+    0.0,
+    0.0,
+    4e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_271": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999995,
+    0.0,
+    0.0,
+    5e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_272": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999869,
+    0.0,
+    0.0,
+    0.000131,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_273": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999992,
+    0.0,
+    0.0,
+    8e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_274": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999992,
+    0.0,
+    0.0,
+    8e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_275": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999987,
+    0.0,
+    0.0,
+    1.3e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_276": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999253,
+    0.0,
+    1e-06,
+    0.000668,
+    7.9e-05,
+    0.0
+   ]
+  },
+  "crazing_277": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999986,
+    0.0,
+    0.0,
+    1.4e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_278": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999967,
+    0.0,
+    0.0,
+    3.3e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_279": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999942,
+    0.0,
+    0.0,
+    5.8e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_280": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.998407,
+    0.0,
+    4e-06,
+    0.000806,
+    0.000784,
+    0.0
+   ]
+  },
+  "crazing_281": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999882,
+    0.0,
+    0.0,
+    0.000118,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_282": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999643,
+    0.0,
+    0.0,
+    0.000356,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_283": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999944,
+    0.0,
+    0.0,
+    5.5e-05,
+    1e-06,
+    0.0
+   ]
+  },
+  "crazing_284": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.992429,
+    0.0,
+    4e-06,
+    0.007567,
+    1e-06,
+    0.0
+   ]
+  },
+  "crazing_285": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999913,
+    0.0,
+    0.0,
+    8.7e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_286": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.998422,
+    0.0,
+    1e-06,
+    0.001573,
+    4e-06,
+    0.0
+   ]
+  },
+  "crazing_287": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999924,
+    0.0,
+    0.0,
+    7.6e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_288": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999899,
+    0.0,
+    0.0,
+    0.000101,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_289": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999509,
+    0.0,
+    1e-06,
+    0.00049,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_290": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.99999,
+    0.0,
+    0.0,
+    1e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_291": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999974,
+    0.0,
+    0.0,
+    2.6e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_292": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.998041,
+    0.0,
+    1e-06,
+    0.001959,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_293": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999991,
+    0.0,
+    0.0,
+    9e-06,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_294": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999006,
+    0.0,
+    1e-06,
+    0.000993,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_295": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.99999,
+    0.0,
+    0.0,
+    1e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_296": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999123,
+    0.0,
+    1e-06,
+    0.000877,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_297": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999765,
+    0.0,
+    0.0,
+    0.000235,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_298": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999937,
+    0.0,
+    0.0,
+    6.3e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_299": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999979,
+    0.0,
+    0.0,
+    2.1e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "crazing_300": {
+   "true": "crazing",
+   "pred": "crazing",
+   "probabilities": [
+    0.999868,
+    0.0,
+    1e-06,
+    0.000132,
+    0.0,
+    0.0
+   ]
+  },
+  "inclusion_241": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.75076,
+    2e-06,
+    0.24289,
+    0.0,
+    0.006348
+   ]
+  },
+  "inclusion_242": {
+   "true": "inclusion",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.47352,
+    0.0,
+    0.526454,
+    0.0,
+    2.6e-05
+   ]
+  },
+  "inclusion_243": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.507041,
+    1e-06,
+    0.490566,
+    0.0,
+    0.002392
+   ]
+  },
+  "inclusion_244": {
+   "true": "inclusion",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.149501,
+    0.0,
+    0.849625,
+    0.0,
+    0.000873
+   ]
+  },
+  "inclusion_245": {
+   "true": "inclusion",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.245103,
+    0.0,
+    0.753507,
+    0.0,
+    0.00139
+   ]
+  },
+  "inclusion_246": {
+   "true": "inclusion",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.434631,
+    0.0,
+    0.511315,
+    0.0,
+    0.054054
+   ]
+  },
+  "inclusion_247": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.772117,
+    0.0,
+    0.16608,
+    0.0,
+    0.061803
+   ]
+  },
+  "inclusion_248": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.740628,
+    4e-06,
+    0.249636,
+    0.0,
+    0.009732
+   ]
+  },
+  "inclusion_249": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.795711,
+    0.0,
+    0.19503,
+    0.0,
+    0.009259
+   ]
+  },
+  "inclusion_250": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.773036,
+    0.0,
+    0.212913,
+    0.0,
+    0.014051
+   ]
+  },
+  "inclusion_251": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.659408,
+    1e-06,
+    0.340157,
+    0.0,
+    0.000434
+   ]
+  },
+  "inclusion_252": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.762097,
+    0.0,
+    0.227269,
+    0.0,
+    0.010634
+   ]
+  },
+  "inclusion_253": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.73893,
+    1e-06,
+    0.173814,
+    0.0,
+    0.087255
+   ]
+  },
+  "inclusion_254": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.786583,
+    0.0,
+    0.193393,
+    0.0,
+    0.020024
+   ]
+  },
+  "inclusion_255": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.766691,
+    0.0,
+    0.211572,
+    0.0,
+    0.021737
+   ]
+  },
+  "inclusion_256": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.795108,
+    2e-06,
+    0.187804,
+    0.0,
+    0.017087
+   ]
+  },
+  "inclusion_257": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.910876,
+    0.0,
+    0.04784,
+    0.0,
+    0.041283
+   ]
+  },
+  "inclusion_258": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999835,
+    0.0,
+    5.4e-05,
+    0.0,
+    0.000111
+   ]
+  },
+  "inclusion_259": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.994966,
+    0.0,
+    0.002175,
+    0.0,
+    0.002859
+   ]
+  },
+  "inclusion_260": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.974629,
+    0.0,
+    0.020903,
+    0.0,
+    0.004469
+   ]
+  },
+  "inclusion_261": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.986025,
+    0.0,
+    0.0106,
+    0.0,
+    0.003375
+   ]
+  },
+  "inclusion_262": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999863,
+    0.0,
+    8.5e-05,
+    0.0,
+    5.2e-05
+   ]
+  },
+  "inclusion_263": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999894,
+    0.0,
+    3.9e-05,
+    0.0,
+    6.7e-05
+   ]
+  },
+  "inclusion_264": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999734,
+    0.0,
+    6.6e-05,
+    0.0,
+    0.0002
+   ]
+  },
+  "inclusion_265": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.992859,
+    0.0,
+    0.001657,
+    0.0,
+    0.005483
+   ]
+  },
+  "inclusion_266": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999923,
+    0.0,
+    3.7e-05,
+    0.0,
+    4e-05
+   ]
+  },
+  "inclusion_267": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999972,
+    0.0,
+    1.3e-05,
+    0.0,
+    1.5e-05
+   ]
+  },
+  "inclusion_268": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999898,
+    0.0,
+    2.7e-05,
+    0.0,
+    7.5e-05
+   ]
+  },
+  "inclusion_269": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.904389,
+    9e-06,
+    0.069166,
+    1e-06,
+    0.026436
+   ]
+  },
+  "inclusion_270": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999642,
+    0.0,
+    0.000163,
+    0.0,
+    0.000194
+   ]
+  },
+  "inclusion_271": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.990494,
+    0.0,
+    0.005334,
+    0.0,
+    0.004172
+   ]
+  },
+  "inclusion_272": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999959,
+    0.0,
+    2.8e-05,
+    0.0,
+    1.3e-05
+   ]
+  },
+  "inclusion_273": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999831,
+    0.0,
+    6.3e-05,
+    0.0,
+    0.000105
+   ]
+  },
+  "inclusion_274": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.992793,
+    0.0,
+    0.003289,
+    0.0,
+    0.003918
+   ]
+  },
+  "inclusion_275": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.99954,
+    0.0,
+    0.00024,
+    0.0,
+    0.00022
+   ]
+  },
+  "inclusion_276": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999501,
+    0.0,
+    0.000155,
+    0.0,
+    0.000344
+   ]
+  },
+  "inclusion_277": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.997815,
+    0.0,
+    0.00102,
+    0.0,
+    0.001165
+   ]
+  },
+  "inclusion_278": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999622,
+    0.0,
+    0.000109,
+    0.0,
+    0.000269
+   ]
+  },
+  "inclusion_279": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999835,
+    0.0,
+    4.7e-05,
+    0.0,
+    0.000119
+   ]
+  },
+  "inclusion_280": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.99997,
+    0.0,
+    1.7e-05,
+    0.0,
+    1.3e-05
+   ]
+  },
+  "inclusion_281": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999368,
+    0.0,
+    0.000296,
+    0.0,
+    0.000336
+   ]
+  },
+  "inclusion_282": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999565,
+    0.0,
+    0.000391,
+    0.0,
+    4.4e-05
+   ]
+  },
+  "inclusion_283": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.659338,
+    1e-06,
+    0.15659,
+    1.1e-05,
+    0.18406
+   ]
+  },
+  "inclusion_284": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.99487,
+    0.0,
+    0.002934,
+    0.0,
+    0.002196
+   ]
+  },
+  "inclusion_285": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999299,
+    0.0,
+    0.0004,
+    0.0,
+    0.000301
+   ]
+  },
+  "inclusion_286": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.998979,
+    0.0,
+    0.000924,
+    0.0,
+    9.7e-05
+   ]
+  },
+  "inclusion_287": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.998484,
+    0.0,
+    0.000305,
+    0.0,
+    0.001212
+   ]
+  },
+  "inclusion_288": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.972496,
+    0.0,
+    0.000311,
+    0.0,
+    0.027193
+   ]
+  },
+  "inclusion_289": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999008,
+    0.0,
+    0.000637,
+    0.0,
+    0.000356
+   ]
+  },
+  "inclusion_290": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.998926,
+    0.0,
+    0.000929,
+    0.0,
+    0.000145
+   ]
+  },
+  "inclusion_291": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999362,
+    0.0,
+    0.000616,
+    0.0,
+    2.1e-05
+   ]
+  },
+  "inclusion_292": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.998735,
+    0.0,
+    0.001223,
+    0.0,
+    4.1e-05
+   ]
+  },
+  "inclusion_293": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.998985,
+    0.0,
+    0.000528,
+    0.0,
+    0.000488
+   ]
+  },
+  "inclusion_294": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.998597,
+    0.0,
+    0.000526,
+    0.0,
+    0.000876
+   ]
+  },
+  "inclusion_295": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.999689,
+    0.0,
+    0.000169,
+    0.0,
+    0.000143
+   ]
+  },
+  "inclusion_296": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.994463,
+    0.0,
+    0.001397,
+    0.0,
+    0.00414
+   ]
+  },
+  "inclusion_297": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.643745,
+    6e-06,
+    0.354914,
+    0.0,
+    0.001335
+   ]
+  },
+  "inclusion_298": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.92764,
+    0.0,
+    0.042917,
+    0.0,
+    0.029442
+   ]
+  },
+  "inclusion_299": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.66335,
+    0.0,
+    0.330853,
+    0.0,
+    0.005796
+   ]
+  },
+  "inclusion_300": {
+   "true": "inclusion",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.998382,
+    0.0,
+    0.000964,
+    0.0,
+    0.000654
+   ]
+  },
+  "patches_241": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_242": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_243": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_244": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_245": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_246": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_247": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_248": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_249": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_250": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_251": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999497,
+    0.000503,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_252": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    6e-06,
+    0.0,
+    0.999979,
+    8e-06,
+    0.0,
+    7e-06
+   ]
+  },
+  "patches_253": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999997,
+    0.0,
+    0.0,
+    2e-06
+   ]
+  },
+  "patches_254": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_255": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999988,
+    1.1e-05,
+    0.0,
+    1e-06
+   ]
+  },
+  "patches_256": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_257": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_258": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_259": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_260": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_261": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999946,
+    7e-06,
+    0.0,
+    4.7e-05
+   ]
+  },
+  "patches_262": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_263": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_264": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999994,
+    1e-06,
+    0.0,
+    5e-06
+   ]
+  },
+  "patches_265": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_266": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999996,
+    0.0,
+    0.0,
+    4e-06
+   ]
+  },
+  "patches_267": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_268": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_269": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_270": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_271": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_272": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999986,
+    1.4e-05,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_273": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_274": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_275": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.99997,
+    2e-06,
+    0.0,
+    2.8e-05
+   ]
+  },
+  "patches_276": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_277": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_278": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999978,
+    3e-06,
+    0.0,
+    1.9e-05
+   ]
+  },
+  "patches_279": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_280": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_281": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_282": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_283": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999956,
+    7e-06,
+    0.0,
+    3.7e-05
+   ]
+  },
+  "patches_284": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_285": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_286": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_287": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_288": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999998,
+    0.0,
+    0.0,
+    2e-06
+   ]
+  },
+  "patches_289": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_290": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_291": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_292": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_293": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_294": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_295": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_296": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_297": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "patches_298": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999999,
+    0.0,
+    0.0,
+    1e-06
+   ]
+  },
+  "patches_299": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1e-06
+   ]
+  },
+  "patches_300": {
+   "true": "patches",
+   "pred": "patches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.999999,
+    0.0,
+    0.0,
+    1e-06
+   ]
+  },
+  "pitted_surface_241": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_242": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_243": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    4e-06,
+    0.0,
+    0.999994,
+    2e-06,
+    0.0
+   ]
+  },
+  "pitted_surface_244": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.000217,
+    0.002857,
+    0.000349,
+    0.966884,
+    0.022478,
+    0.007215
+   ]
+  },
+  "pitted_surface_245": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    2.2e-05,
+    0.000535,
+    1e-06,
+    0.847093,
+    0.152216,
+    0.000133
+   ]
+  },
+  "pitted_surface_246": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.000374,
+    0.0,
+    0.999602,
+    1.2e-05,
+    1.2e-05
+   ]
+  },
+  "pitted_surface_247": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_248": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_249": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_250": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_251": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    9.2e-05,
+    0.0,
+    0.999906,
+    1e-06,
+    1e-06
+   ]
+  },
+  "pitted_surface_252": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.002163,
+    0.0,
+    0.99774,
+    4.9e-05,
+    4.8e-05
+   ]
+  },
+  "pitted_surface_253": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_254": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_255": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_256": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.000242,
+    0.0,
+    0.999755,
+    1e-06,
+    2e-06
+   ]
+  },
+  "pitted_surface_257": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.007893,
+    0.0,
+    0.992016,
+    6e-06,
+    8.5e-05
+   ]
+  },
+  "pitted_surface_258": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_259": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_260": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    6e-06,
+    0.0,
+    0.999923,
+    7e-05,
+    0.0
+   ]
+  },
+  "pitted_surface_261": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_262": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_263": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    2e-06,
+    3e-06,
+    1e-06,
+    0.999962,
+    3.2e-05,
+    0.0
+   ]
+  },
+  "pitted_surface_264": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    4e-05,
+    0.0,
+    0.999535,
+    0.000422,
+    3e-06
+   ]
+  },
+  "pitted_surface_265": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.004624,
+    0.0,
+    0.995352,
+    1e-06,
+    2.3e-05
+   ]
+  },
+  "pitted_surface_266": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.000175,
+    0.0,
+    0.999809,
+    1.4e-05,
+    2e-06
+   ]
+  },
+  "pitted_surface_267": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.00033,
+    0.0,
+    0.999479,
+    0.000178,
+    1.4e-05
+   ]
+  },
+  "pitted_surface_268": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    2e-06,
+    0.0,
+    0.999995,
+    3e-06,
+    0.0
+   ]
+  },
+  "pitted_surface_269": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_270": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_271": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_272": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    3.7e-05,
+    0.0,
+    0.999897,
+    6.2e-05,
+    5e-06
+   ]
+  },
+  "pitted_surface_273": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.003771,
+    0.0,
+    0.994201,
+    0.001734,
+    0.000294
+   ]
+  },
+  "pitted_surface_274": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.001156,
+    0.0,
+    0.99625,
+    0.002435,
+    0.000158
+   ]
+  },
+  "pitted_surface_275": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    2e-06,
+    0.0,
+    0.998496,
+    0.001501,
+    1e-06
+   ]
+  },
+  "pitted_surface_276": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    7.2e-05,
+    0.055644,
+    0.944284,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_277": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    2e-06,
+    0.0,
+    0.999998,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_278": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    2e-06,
+    0.0,
+    0.999998,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_279": {
+   "true": "pitted_surface",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000659,
+    0.000868,
+    6.7e-05,
+    0.222368,
+    0.774701,
+    0.001337
+   ]
+  },
+  "pitted_surface_280": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    6.8e-05,
+    0.074269,
+    0.004031,
+    0.907791,
+    0.000147,
+    0.013694
+   ]
+  },
+  "pitted_surface_281": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.001047,
+    0.0,
+    0.998952,
+    0.0,
+    1e-06
+   ]
+  },
+  "pitted_surface_282": {
+   "true": "pitted_surface",
+   "pred": "inclusion",
+   "probabilities": [
+    0.0,
+    0.948028,
+    0.0,
+    0.051524,
+    1e-06,
+    0.000446
+   ]
+  },
+  "pitted_surface_283": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    2.6e-05,
+    0.0,
+    0.999974,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_284": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    2e-06,
+    0.0,
+    0.999998,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_285": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.064734,
+    0.0,
+    0.933891,
+    6.9e-05,
+    0.001307
+   ]
+  },
+  "pitted_surface_286": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.00019,
+    0.0,
+    0.99981,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_287": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    4e-06,
+    0.0,
+    0.998376,
+    0.001619,
+    1e-06
+   ]
+  },
+  "pitted_surface_288": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.000259,
+    0.0,
+    0.999741,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_289": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    1.5e-05,
+    0.0,
+    0.999985,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_290": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    5.5e-05,
+    0.0,
+    0.999945,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_291": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.003422,
+    0.0,
+    0.0,
+    0.996578,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_292": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.006221,
+    0.0,
+    0.233253,
+    0.760525,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_293": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_294": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.004168,
+    0.001576,
+    0.453501,
+    0.469643,
+    0.009118,
+    0.061995
+   ]
+  },
+  "pitted_surface_295": {
+   "true": "pitted_surface",
+   "pred": "patches",
+   "probabilities": [
+    0.037103,
+    3e-06,
+    0.755436,
+    0.204996,
+    9.9e-05,
+    0.002363
+   ]
+  },
+  "pitted_surface_296": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.014589,
+    0.0,
+    0.006904,
+    0.978507,
+    0.0,
+    0.0
+   ]
+  },
+  "pitted_surface_297": {
+   "true": "pitted_surface",
+   "pred": "patches",
+   "probabilities": [
+    0.052683,
+    0.00059,
+    0.640498,
+    0.220858,
+    0.035242,
+    0.050127
+   ]
+  },
+  "pitted_surface_298": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    0.002748,
+    0.0,
+    0.997251,
+    0.0,
+    1e-06
+   ]
+  },
+  "pitted_surface_299": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    3e-06,
+    0.077448,
+    9.3e-05,
+    0.914469,
+    8.2e-05,
+    0.007905
+   ]
+  },
+  "pitted_surface_300": {
+   "true": "pitted_surface",
+   "pred": "pitted_surface",
+   "probabilities": [
+    0.0,
+    4e-06,
+    0.0,
+    0.999996,
+    0.0,
+    0.0
+   ]
+  },
+  "rolled-in_scale_241": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000216,
+    0.0,
+    0.0,
+    0.000943,
+    0.998838,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_242": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000486,
+    0.0,
+    0.0,
+    0.000448,
+    0.999065,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_243": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000211,
+    0.0,
+    0.0,
+    0.00061,
+    0.999178,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_244": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000486,
+    0.0,
+    0.0,
+    0.000499,
+    0.999014,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_245": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000299,
+    0.0,
+    0.0,
+    0.000382,
+    0.999318,
+    0.0
+   ]
+  },
+  "rolled-in_scale_246": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.00021,
+    0.0,
+    0.0,
+    0.000552,
+    0.999236,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_247": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.001232,
+    0.0,
+    1e-06,
+    0.000964,
+    0.997798,
+    5e-06
+   ]
+  },
+  "rolled-in_scale_248": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000265,
+    1e-06,
+    1e-06,
+    0.001352,
+    0.998379,
+    3e-06
+   ]
+  },
+  "rolled-in_scale_249": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000287,
+    0.0,
+    0.0,
+    0.000669,
+    0.999043,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_250": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000294,
+    5e-06,
+    2e-06,
+    0.015727,
+    0.983952,
+    2e-05
+   ]
+  },
+  "rolled-in_scale_251": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000111,
+    1e-06,
+    0.0,
+    0.0056,
+    0.994284,
+    4e-06
+   ]
+  },
+  "rolled-in_scale_252": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.001663,
+    0.0,
+    5e-06,
+    0.002288,
+    0.996038,
+    7e-06
+   ]
+  },
+  "rolled-in_scale_253": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.001297,
+    0.0,
+    2e-06,
+    0.001006,
+    0.997691,
+    4e-06
+   ]
+  },
+  "rolled-in_scale_254": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    9.6e-05,
+    3e-06,
+    0.0,
+    0.001768,
+    0.998125,
+    7e-06
+   ]
+  },
+  "rolled-in_scale_255": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000255,
+    0.0,
+    0.0,
+    0.001913,
+    0.997829,
+    3e-06
+   ]
+  },
+  "rolled-in_scale_256": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000232,
+    1e-06,
+    0.0,
+    0.001637,
+    0.998127,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_257": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000459,
+    0.0,
+    0.0,
+    0.000414,
+    0.999125,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_258": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000204,
+    0.0,
+    0.0,
+    0.000687,
+    0.999106,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_259": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.00039,
+    0.0,
+    0.0,
+    8.4e-05,
+    0.999525,
+    0.0
+   ]
+  },
+  "rolled-in_scale_260": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000102,
+    0.0,
+    0.0,
+    0.000228,
+    0.999669,
+    0.0
+   ]
+  },
+  "rolled-in_scale_261": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000228,
+    0.0,
+    0.0,
+    0.000747,
+    0.999023,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_262": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000139,
+    0.0,
+    0.0,
+    0.000572,
+    0.999286,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_263": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000454,
+    0.0,
+    0.0,
+    0.00033,
+    0.999216,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_264": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.00111,
+    0.0,
+    0.0,
+    0.000324,
+    0.998565,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_265": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000352,
+    0.0,
+    0.0,
+    0.001399,
+    0.998247,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_266": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000155,
+    0.0,
+    0.0,
+    0.001059,
+    0.998784,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_267": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000127,
+    1e-06,
+    0.0,
+    0.001098,
+    0.998769,
+    5e-06
+   ]
+  },
+  "rolled-in_scale_268": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000223,
+    0.0,
+    0.0,
+    9.9e-05,
+    0.999677,
+    0.0
+   ]
+  },
+  "rolled-in_scale_269": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    2.1e-05,
+    0.0,
+    0.0,
+    0.000507,
+    0.999471,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_270": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000117,
+    0.0,
+    0.0,
+    0.000101,
+    0.999781,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_271": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    8.1e-05,
+    0.0,
+    0.0,
+    0.001037,
+    0.99888,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_272": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    4.9e-05,
+    0.0,
+    0.0,
+    0.000163,
+    0.999788,
+    0.0
+   ]
+  },
+  "rolled-in_scale_273": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    5.4e-05,
+    0.0,
+    0.0,
+    7.7e-05,
+    0.999868,
+    0.0
+   ]
+  },
+  "rolled-in_scale_274": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000572,
+    0.0,
+    0.0,
+    0.000266,
+    0.99916,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_275": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    5.9e-05,
+    1e-06,
+    0.0,
+    0.001847,
+    0.99809,
+    3e-06
+   ]
+  },
+  "rolled-in_scale_276": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    1.6e-05,
+    4e-06,
+    0.0,
+    0.002116,
+    0.997856,
+    8e-06
+   ]
+  },
+  "rolled-in_scale_277": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    5.9e-05,
+    0.0,
+    0.0,
+    0.001195,
+    0.998742,
+    4e-06
+   ]
+  },
+  "rolled-in_scale_278": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.00011,
+    0.0,
+    0.0,
+    0.000297,
+    0.999591,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_279": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000102,
+    0.0,
+    0.0,
+    0.000394,
+    0.999504,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_280": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    2.8e-05,
+    3e-06,
+    0.0,
+    0.000459,
+    0.999501,
+    9e-06
+   ]
+  },
+  "rolled-in_scale_281": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    5.1e-05,
+    1e-06,
+    0.0,
+    0.001407,
+    0.998538,
+    3e-06
+   ]
+  },
+  "rolled-in_scale_282": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000527,
+    0.0,
+    0.0,
+    0.000184,
+    0.999286,
+    2e-06
+   ]
+  },
+  "rolled-in_scale_283": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.021818,
+    0.0,
+    1e-06,
+    0.000483,
+    0.977697,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_284": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.001261,
+    0.0,
+    0.0,
+    0.000406,
+    0.998324,
+    8e-06
+   ]
+  },
+  "rolled-in_scale_285": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000257,
+    0.0,
+    0.0,
+    5.2e-05,
+    0.999691,
+    0.0
+   ]
+  },
+  "rolled-in_scale_286": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    8e-05,
+    0.0,
+    0.0,
+    7.7e-05,
+    0.999842,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_287": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000763,
+    0.0,
+    0.0,
+    0.000821,
+    0.998415,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_288": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000791,
+    0.0,
+    0.0,
+    9.8e-05,
+    0.999112,
+    0.0
+   ]
+  },
+  "rolled-in_scale_289": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000426,
+    0.0,
+    0.0,
+    5e-05,
+    0.999524,
+    0.0
+   ]
+  },
+  "rolled-in_scale_290": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000512,
+    0.0,
+    0.0,
+    0.000244,
+    0.999243,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_291": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.00227,
+    0.0,
+    2e-06,
+    0.000933,
+    0.996787,
+    8e-06
+   ]
+  },
+  "rolled-in_scale_292": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000281,
+    0.0,
+    0.0,
+    2.3e-05,
+    0.999696,
+    0.0
+   ]
+  },
+  "rolled-in_scale_293": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000225,
+    0.0,
+    0.0,
+    6.5e-05,
+    0.99971,
+    0.0
+   ]
+  },
+  "rolled-in_scale_294": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000161,
+    0.0,
+    0.0,
+    9.9e-05,
+    0.99974,
+    0.0
+   ]
+  },
+  "rolled-in_scale_295": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    4.7e-05,
+    0.0,
+    0.0,
+    2.6e-05,
+    0.999926,
+    0.0
+   ]
+  },
+  "rolled-in_scale_296": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    6e-05,
+    0.0,
+    0.0,
+    0.000138,
+    0.999802,
+    0.0
+   ]
+  },
+  "rolled-in_scale_297": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000635,
+    0.0,
+    0.0,
+    9e-05,
+    0.999274,
+    0.0
+   ]
+  },
+  "rolled-in_scale_298": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000122,
+    0.0,
+    0.0,
+    5.5e-05,
+    0.999822,
+    0.0
+   ]
+  },
+  "rolled-in_scale_299": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000118,
+    0.0,
+    0.0,
+    0.000317,
+    0.999564,
+    1e-06
+   ]
+  },
+  "rolled-in_scale_300": {
+   "true": "rolled-in_scale",
+   "pred": "rolled-in_scale",
+   "probabilities": [
+    0.000108,
+    0.0,
+    0.0,
+    0.001166,
+    0.998725,
+    1e-06
+   ]
+  },
+  "scratches_241": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_242": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_243": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.001102,
+    0.0,
+    0.0,
+    0.998898
+   ]
+  },
+  "scratches_244": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_245": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.000942,
+    0.000632,
+    0.000162,
+    0.0,
+    0.998264
+   ]
+  },
+  "scratches_246": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.000531,
+    2.4e-05,
+    0.000149,
+    1.8e-05,
+    0.999279
+   ]
+  },
+  "scratches_247": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    3e-06,
+    1.3e-05,
+    0.0,
+    0.0,
+    0.999985
+   ]
+  },
+  "scratches_248": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.007943,
+    2.1e-05,
+    0.01076,
+    3.9e-05,
+    0.981237
+   ]
+  },
+  "scratches_249": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_250": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_251": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1e-06,
+    0.0,
+    0.0,
+    0.999999
+   ]
+  },
+  "scratches_252": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_253": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_254": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_255": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_256": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_257": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_258": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_259": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_260": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_261": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_262": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_263": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_264": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_265": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_266": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_267": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_268": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_269": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_270": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_271": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_272": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_273": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_274": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_275": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_276": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_277": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_278": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    2e-06,
+    0.0,
+    0.0,
+    0.999998
+   ]
+  },
+  "scratches_279": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_280": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_281": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_282": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.000472,
+    0.0,
+    0.0,
+    0.999528
+   ]
+  },
+  "scratches_283": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_284": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    1e-06,
+    0.0,
+    0.0,
+    0.999999
+   ]
+  },
+  "scratches_285": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    2e-06,
+    0.0,
+    0.0,
+    0.999998
+   ]
+  },
+  "scratches_286": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    8.1e-05,
+    0.0,
+    0.0,
+    0.999919
+   ]
+  },
+  "scratches_287": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    2e-06,
+    0.0,
+    0.0,
+    0.999998
+   ]
+  },
+  "scratches_288": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_289": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_290": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_291": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_292": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_293": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    2e-06,
+    0.0,
+    0.0,
+    0.0,
+    0.999998
+   ]
+  },
+  "scratches_294": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_295": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_296": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_297": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    1.9e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.999981
+   ]
+  },
+  "scratches_298": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_299": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "scratches_300": {
+   "true": "scratches",
+   "pred": "scratches",
+   "probabilities": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.999999
+   ]
+  }
+ }
+}

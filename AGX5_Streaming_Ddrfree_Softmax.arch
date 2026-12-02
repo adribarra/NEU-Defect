@@ -4,14 +4,14 @@ c_vector : 4
 #arch_precision : FP12AGX
 arch_precision : FP11
 
-stream_buffer_depth : 2048
+stream_buffer_depth : 12288   # 8192: height-concat error; 12288 compiles (207 M20Ks, vs 215 at 16384); 4096: width-concat error
 
 enable_parameter_rom : true
 enable_debug : false
 
 #output_channels_max : 16384
-#output_image_height_max : 256
-#output_image_width_max : 256
+#output_image_height_max : 256   # left at default: changing it did not fix the concat error
+#output_image_width_max : 256    # left at default (1024 triggers output_channels_max > 8160 error)
 
 enable_eltwise_mult : true
 
@@ -61,8 +61,8 @@ pe_array {
 }
 
 filter_scratchpad {
-  filter_depth : 1532
-  bias_scale_depth : 26
+  filter_depth : 10726   # exact value reported by dla_compiler (LeNet: 1532)
+  bias_scale_depth : 48   # exact value reported by dla_compiler (LeNet: 26)
 }
 
 dma {
@@ -137,7 +137,7 @@ custom_aux_primitive {
 }
 
 config_network {
-  config_cache_depth : 641
+  config_cache_depth : 641   # compiler needs only 641 once stream_buffer_depth is 16384 (769 was needed while slicing)
   modules {
     module {
       name : 'filter_reader'

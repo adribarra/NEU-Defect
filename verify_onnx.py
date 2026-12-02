@@ -8,13 +8,24 @@
 Usage: python verify_onnx.py [--onnx Defect-classifier.onnx] [--weights model.pth]
 Optional: add --ir Defect-classifier.xml to also compare the OpenVINO IR (needs openvino).
 """
+import sys
+
+# The CoreDLA openvino module must be imported BEFORE torch/numpy/onnxruntime, otherwise it
+# fails with "Another python module imported before openvino loaded libstdc++".
+if "--ir" in sys.argv:
+    import openvino as ov
+
 import argparse
 import json
 import os
 
 import numpy as np
-import onnxruntime as ort
 import torch
+
+try:  # onnxruntime is optional: without it only the OpenVINO IR (--ir) is checked
+    import onnxruntime as ort
+except ImportError:
+    ort = None
 
 from model_neu import IMG_SIZE, Net
 from neu_preprocess import CLASSES
@@ -31,12 +42,14 @@ model = Net()
 model.load_state_dict(torch.load(args.weights, map_location="cpu"))
 model.eval()
 
-sess = ort.InferenceSession(args.onnx, providers=["CPUExecutionProvider"])
-in_name = sess.get_inputs()[0].name
-
-runners = {"onnxruntime": lambda x: sess.run(None, {in_name: x})[0]}
+runners = {}
+if ort is not None:
+    sess = ort.InferenceSession(args.onnx, providers=["CPUExecutionProvider"])
+    in_name = sess.get_inputs()[0].name
+    runners["onnxruntime"] = lambda x: sess.run(None, {in_name: x})[0]
+else:
+    print("onnxruntime not installed -> skipping the ONNX Runtime check (pip install onnxruntime to enable)")
 if args.ir:
-    import openvino as ov
     compiled = ov.Core().compile_model(args.ir, "CPU")
     runners["openvino_ir"] = lambda x: compiled(x)[compiled.output(0)]
 
