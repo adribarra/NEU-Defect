@@ -4,7 +4,7 @@ Usage:
   python compare_emulation.py                                   # data/reference_outputs.json vs emu_results/
   python compare_emulation.py --reference data_test/reference_outputs.json --results emu_results_test
 
-For every <name>.txt in the results folder, the numbers are read (the 6 class probabilities),
+For every <name>.txt in the results folder, the 6 class probabilities are read (comments after '#' ignored),
 and compared with the reference for <name>. Reports:
   - accuracy of the emulation vs the true labels, and of PyTorch (FP32) vs the true labels
   - how often emulation and PyTorch predict the same class
@@ -33,7 +33,9 @@ for path in sorted(glob.glob(os.path.join(args.results, "*.txt"))):
     if stem not in samples:
         continue
     text = open(path).read()
-    vals = [float(v) for v in NUM.findall(text)]
+    # result.txt lines look like "0.500000 # Layout: [N,C]; Index: 0 3": keep only the value before '#'
+    body = "\n".join(line.split("#", 1)[0] for line in text.splitlines())
+    vals = [float(v) for v in NUM.findall(body)]
     if len(vals) < len(classes):
         bad.append((stem, text.strip()[:200]))
         continue

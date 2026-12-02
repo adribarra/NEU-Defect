@@ -6,6 +6,7 @@
 #   ./run_emulation.sh data/crazing_241.bin                  # a single sample
 #   ./run_emulation.sh data/*.bin                            # the 18 samples
 #   ./run_emulation.sh -o emu_results_test data_test/*.bin   # full test set (360 images)
+# Re-running skips inputs that already have a result in <outdir> (FORCE=1 to redo them all).
 # Output: <outdir>/<name>.txt (result.txt of each run) and <outdir>/<name>.log (console output)
 
 set -u
@@ -28,6 +29,10 @@ for f in "$@"; do
   n=$((n+1))
   stem=$(basename "$f" .bin)
   case "$f" in /*) src=$f ;; *) src=$PROJ/$f ;; esac
+  # resumable: skip inputs that already have a result (use a new -o folder or FORCE=1 to redo)
+  if [ -s "$PROJ/$OUT/$stem.txt" ] && [ "${FORCE:-0}" != "1" ]; then
+    ok=$((ok+1)); echo "[$n/$#] $stem: already done, skipped"; continue
+  fi
   rm -f pipe result.txt
 
   "$BENCH" -b 1 -niter 1 -nireq 1 -m "$NET" -d HETERO:FPGA \
