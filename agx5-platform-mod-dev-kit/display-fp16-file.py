@@ -1,37 +1,34 @@
-import numpy as np
+"""Show a 64x64 FP16 input file as a small ASCII picture (to check what is sent to the FPGA).
+
+Usage: python display-fp16-file.py input.bin
+Prints 64 columns x 32 rows (two image rows are averaged into one text row);
+darker text = darker pixel.
+"""
 import sys
 
+import numpy as np
 
-def ascii_image(image):
-	print("")
-	#print(image.len)
-	for i in range(28):
-		for j in range(28):
-			if image[(i*28)+j] > 0:
-				print("*", end="")
-			else:
-				print("0", end="")
-		print("")
+SIDE = 64
+RAMP = " .:-=+*#%@"  # dark -> bright
 
 
-def convert_fp16_binary_to_ascii(input_file):
-    # Read the binary file as FP16
-    data = np.fromfile(input_file, dtype=np.float16)
-    
-    # Write each value to the output file in ASCII format
-    #with open(output_file, 'w') as f:
-    #    for value in data:
-    #        f.write(f"{value}\n")
-    ascii_image(data)
+def main():
+    if len(sys.argv) != 2:
+        print(__doc__)
+        sys.exit(1)
+    data = np.fromfile(sys.argv[1], dtype=np.float16).astype(np.float32)
+    if data.size != SIDE * SIDE:
+        print(f"Expected {SIDE * SIDE} values, found {data.size}")
+        sys.exit(2)
+    img = data.reshape(SIDE, SIDE)
+    lo, hi = float(img.min()), float(img.max())
+    scaled = (img - lo) / max(hi - lo, 1e-6)
+    rows = (scaled[0::2] + scaled[1::2]) / 2
+    print()
+    for r in rows:
+        print("".join(RAMP[min(int(v * len(RAMP)), len(RAMP) - 1)] for v in r))
+    print(f"\nvalue range: [{lo:.3f}, {hi:.3f}]")
+
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        print("Usage: python convert_fp16_to_ascii.py <input_file>")
-        sys.exit(1)
-
-    input_file = sys.argv[1]
-    #output_file = sys.argv[2]
-
-    convert_fp16_binary_to_ascii(input_file)
-
-
+    main()

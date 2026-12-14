@@ -1,0 +1,100 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Setup 'board_inst|system_clk_iopll|system_clk_iopll_outclk0'
+Slack : 3.707
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Setup 'altera_reserved_tck'
+Slack : 12.122
+TNS   : 0.000
+Corner: Slow fix6 100C Model
+
+Type  : Setup 'board_inst|system_clk_iopll|system_clk_iopll_refclk'
+Slack : 33.196
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+Type  : Hold 'board_inst|system_clk_iopll|system_clk_iopll_refclk'
+Slack : 0.006
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Hold 'board_inst|system_clk_iopll|system_clk_iopll_outclk0'
+Slack : 0.015
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Hold 'altera_reserved_tck'
+Slack : 0.092
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Recovery 'board_inst|system_clk_iopll|system_clk_iopll_outclk0'
+Slack : 7.389
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Recovery 'board_inst|system_clk_iopll|system_clk_iopll_refclk'
+Slack : 38.246
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Recovery 'altera_reserved_tck'
+Slack : 60.489
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Removal 'board_inst|system_clk_iopll|system_clk_iopll_outclk0'
+Slack : 0.149
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Removal 'board_inst|system_clk_iopll|system_clk_iopll_refclk'
+Slack : 0.152
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Removal 'altera_reserved_tck'
+Slack : 0.176
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Minimum Pulse Width 'internal_clk'
+Slack : 2.398
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+Type  : Minimum Pulse Width 'board_inst|system_clk_iopll|system_clk_iopll_outclk0'
+Slack : 4.290
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+Type  : Minimum Pulse Width 'board_inst|system_clk_iopll|system_clk_iopll|tennm_ph2_iopll|ref_clk0'
+Slack : 18.816
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+Type  : Minimum Pulse Width 'board_inst|system_clk_iopll|system_clk_iopll_refclk'
+Slack : 19.265
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Minimum Pulse Width 'board_inst|system_clk_iopll|system_clk_iopll_m_cnt_clk'
+Slack : 19.831
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Minimum Pulse Width 'board_inst|system_clk_iopll|system_clk_iopll_n_cnt_clk'
+Slack : 19.911
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Minimum Pulse Width 'altera_reserved_tck'
+Slack : 28.558
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+------------------------------------------------------------

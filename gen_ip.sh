@@ -39,6 +39,10 @@ ls ./build-agx5-neu/coredla_ip/altera_ai_ip/verilog/ | head
 
 # 3. optional: copy the IP into the Quartus project folder (e.g. on the Windows side)
 if [ $# -ge 1 ]; then
+  if [ ! -d "$1" ]; then
+    echo "ERROR: destination folder '$1' does not exist; IP was generated in ./build-agx5-neu/coredla_ip but not copied." >&2
+    exit 1
+  fi
   rm -rf "$1/coredla_ip"
   cp -R ./build-agx5-neu/coredla_ip "$1/"
   echo "Copied IP to $1/coredla_ip"

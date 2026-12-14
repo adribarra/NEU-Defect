@@ -111,3 +111,25 @@ dla_create_ip \
 
 
 
+
+
+=====================================================================================
+14  Board demo on the AXC3000 (Windows, PowerShell)    [added for the NEU defect lab]
+=====================================================================================
+Prerequisites: board connected by USB (JTAG), Python with numpy + pillow, Quartus Pro and
+System Console in the PATH, e.g.:
+  $env:Path += ";C:\altera_pro\25.1.1\quartus\bin64;C:\altera_pro\25.1.1\syscon\bin"
+
+14.1  Program the FPGA with the compiled design (or use Quartus Programmer, GUI)
+      jtagconfig                       # shows the cable and the devices in the JTAG chain
+      cd C:\NEU-Defect\build-agx5-neu\hw\output_files
+      quartus_pgm -c 1 -m jtag -o "p;top.sof"
+      (if the chain has several devices, use  top.sof@<device number>  as shown by jtagconfig)
+
+14.2  Run one image through the board
+      cd C:\NEU-Defect\agx5-platform-mod-dev-kit
+      .\demo.bat ..\data\crazing_241.bmp
+
+14.3  Run all 18 samples and compare with PyTorch
+      python run_board_samples.py
+      (optional: --syscon "C:/altera_pro/25.1.1/syscon/bin/system-console.exe")
