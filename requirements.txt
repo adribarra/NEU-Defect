@@ -1,0 +1,10 @@
+# Python packages for the host side (dataset prep, training, ONNX export/verification, board demo scripts).
+# The FPGA AI Suite / OpenVINO tools come from their own installers (see README).
+# Note: torch 2.2.x (the newest wheel on some Intel Macs) needs numpy < 2.
+torch
+numpy<2
+pillow
+matplotlib
+torchinfo
+onnx
+onnxruntime

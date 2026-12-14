@@ -1,0 +1,26 @@
+# Transcribed from a screenshot of: python run_board_samples.py   (AXC3000 board, top.sof from this repo)
+crazing_241              true=crazing          pytorch=crazing          board=crazing          max|dp|=0.0000
+crazing_242              true=crazing          pytorch=crazing          board=crazing          max|dp|=0.0000
+crazing_243              true=crazing          pytorch=crazing          board=crazing          max|dp|=0.0000
+inclusion_241            true=inclusion        pytorch=inclusion        board=inclusion        max|dp|=0.1321
+inclusion_242            true=inclusion        pytorch=pitted_surface   board=pitted_surface   max|dp|=0.2860
+inclusion_243            true=inclusion        pytorch=inclusion        board=pitted_surface   max|dp|=0.2438   <-- differs from PyTorch
+patches_241              true=patches          pytorch=patches          board=patches          max|dp|=0.0000
+patches_242              true=patches          pytorch=patches          board=patches          max|dp|=0.0000
+patches_243              true=patches          pytorch=patches          board=patches          max|dp|=0.0000
+pitted_surface_241       true=pitted_surface   pytorch=pitted_surface   board=pitted_surface   max|dp|=0.0000
+pitted_surface_242       true=pitted_surface   pytorch=pitted_surface   board=pitted_surface   max|dp|=0.0000
+pitted_surface_243       true=pitted_surface   pytorch=pitted_surface   board=pitted_surface   max|dp|=0.0000
+rolled-in_scale_241      true=rolled-in_scale  pytorch=rolled-in_scale  board=rolled-in_scale  max|dp|=0.0012
+rolled-in_scale_242      true=rolled-in_scale  pytorch=rolled-in_scale  board=rolled-in_scale  max|dp|=0.0009
+rolled-in_scale_243      true=rolled-in_scale  pytorch=rolled-in_scale  board=rolled-in_scale  max|dp|=0.0008
+scratches_241            true=scratches        pytorch=scratches        board=scratches        max|dp|=0.0000
+scratches_242            true=scratches        pytorch=scratches        board=scratches        max|dp|=0.0000
+scratches_243            true=scratches        pytorch=scratches        board=scratches        max|dp|=0.0011
+
+=== Summary ===
+samples compared      : 18
+PyTorch FP32 accuracy : 0.9444
+Board accuracy        : 0.8889
+Same class as PyTorch : 0.9444
+Max prob. difference  : 0.2860   mean: 0.0370

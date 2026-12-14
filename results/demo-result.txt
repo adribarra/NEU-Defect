@@ -1,0 +1,117 @@
+*** Convert the image (..\data\crazing_241.bmp) to the 64x64 FP16 binary format ***
+
+..\data\crazing_241.bmp -> input.bin: 64x64 FP16, 8192 bytes, range [-0.675, 2.203]
+
+*** Display image ***
+
+
+@%*+++=+***#**+=====+==+==--+*+=+#%%*#*+*#*#%%#*+**+**+****++++=
+#%**+=+**++**+======-====**+**++****+*###%%***##++++*####++++*+=
+*%+++**+++*#+=+=+=--===+=++**+++**####++*%%%@%@*++==+++##*-=**++
+**+***+*++++*-:-=--=+--+++=+#*+++**+++-=*++**#%%*+*++**+++===*++
+*#*****+++**+-======*=-::-=--=++*=*#+:.+#*+=++*+-=+**##***+**+==
+*++**##*####*++*=-:-++===-+*#+==***#+=*=+++==--=+*+*******++#*++
++******+*#***==++==+*++++++++=++*#*++**+-+*++*+===+=++*#%%*==++=
+*++#***++++***+#*+**#+=++=++==++*%#*#@#####++***+***#*+*%@#++**+
+##+##*+**+***++**+++#+++==-===+*#%%##%%#%#*++*#*+++===++%#+++*#*
+#%##%#%##*###***+=+**+*+=+=+==+*##**##%#%%#++*%*+===*+--=**==***
+%@@@@%%@@%##%#****+=++===+==+++=+*##+*#%###+=+*+==+=++**%@#*=+*+
+#%%@@%%%@@###*#*+=+---::+*+=--++=#@@+=**=+#+**+==+++++*####+-+#*
+**##%%#**###*++=---::=++=-:=-::=*##**+=*#*+-=++-:-=+*+*#@%#*=-==
+#%%%%##%%@###+++==++=+=---=++==+*#***++*###****+==++**#@%###+=+*
+@@@%%%@@@%%##=-==-=====++*=**++*%##%#**#%%%#+++===+++*+####*==*+
+@@%%##%%@%###*=::-++++++===+*=++########%##*+++===-==++**##*+***
+%@#*##%#%#**#*==-:--==---=----+=*%###@%%#**#*=+++++****#%%#***+=
+%%%##%%%%***##+-------==++==++++##%%##%**+++=++=-=+++***#%%*++++
+##*%#*+*%*++*+*+=--===-=====++=+#@%#*+*#%*+=+++=-=++#*+%%#**+=+=
+%#*+=-+#%****+=-----======++*-=+#%%***#+**#*##*+=+**#%****++=-+=
+#**#**#*+*****+=-:..+*++==++*++==*##*=*#####**++++**+*++##+=+++*
+##*****###*++*==-:::=-:---::-:::+##+==###*+**###*+++++*#******+*
+++=+**#**+-=------=-. ..:-===--*+***###*++*++-:++=-=++*##%#++*##
+*#+%%**=**#*=+=+===----===+++-==+*+***##*##++=-=+=+**#+**#%=.-+=
+#%-+=+#*###*++=++=::=++**++*++++*#*****#****####+====**+*##=-+++
+%#==-=++**++++===---=++***++***-+#*###*+***+*****++*+***###***#*
+%#*+=++****++=++========+==+++=-=-+****#*##*##+*++=++**++%#++=+*
+#*+*+******=+=+++===++=+===*#+--=+**=+**+***+**+===+#+==+##+-:==
+%*+*++++#**+*++*+=-=++==++==+*++==+--=+:----==--==-=+++*#%#**+++
+*****==*+**++=++=--=+==-===+=-+++=*#+*+==++=*++**+=***+*****++**
+++===+**+++*++=++===+=-=+++==+#++=**+****+==+++*+*+==++##*+==++=
+*+=+++*++*#*=-++==-=+=-==++=+**++*%**+***++********+####%#=--:-=
+
+value range: [-0.675, 2.203]
+
+*** Run inference on FPGA using system console ***
+
+--------------------------------------------------------------------------------
+ Version 25.1.1 125
+ Copyright (C) 2025 Intel Corporation. All rights reserved.
+ Your use of Intel Corporation's design tools, logic functions
+ and other software and tools, and its AMPP partner logic
+ functions, and any output files from any of the foregoing
+ (including device programming or simulation files), and any
+ associated documentation or information is expressly subject
+ to the terms and conditions of the Intel Program License
+ Subscription Agreement, the Intel Quartus Prime License Agreement,
+ the Intel MegaCore Function License Agreement, or other
+ applicable license agreement, including, without limitation,
+ that your use is for the sole purpose of programming logic
+ devices manufactured by Intel and sold by Intel or its
+ authorized distributors.  Please refer to the applicable
+ agreement for further details. For license details, refer to the
+ End User License Agreement at http://fpgasoftware.intel.com/eula.
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+ Welcome to Intel's FPGA System Console
+
+ This Tcl console provides access to the hardware modules instantiated in your
+ FPGA. You can use System Console for all of the following purposes:
+
+    * To read or write Avalon Memory-Mapped (Avalon-MM) slaves using special
+      masters
+    * To sample the Platform Designer system clock and system reset signal
+    * To run JTAG loopback tests to analyze board noise problems
+    * To shift arbitrary instruction register and data register values to
+      instantiated system level debug (SLD) nodes
+    * To source and probe signals connected to In-System Sources and Probes
+      (ISSP) nodes
+
+--------------------------------------------------------------------------------
+Running functional inference on DDR-Free Design Example
+________________________________________________________________________________
+
+Output shape of graph: [6 1 1]
+c_vector from ../AGX5_Streaming_Ddrfree_Softmax.arch: 4
+Input file: input.bin
+Input size: 0x2000 bytes
+Input file 'input.bin' is too large to fully fit into on-chip memory of size 4096 bytes. Input file will be partitioned and transferred partially.
+
+Expected number of bytes transferred by FPGA AI Suite output streamer: 0x10 bytes
+Number of inferences: 1
+
+________________________________________________________________________________
+                    STARTING FPGA AI SUITE INFERENCE
+________________________________________________________________________________
+
+Completion counter from HW: 0x00000001
+
+1 inferences successfully completed
+
+*** Post process inference results ***
+
+Endianness flipped, 0xFFFF values removed
+Read 12 bytes from the binary file.
+Unpacked 6 float16 values.
+Converted binary file to fp16 format, stored in result_hw.txt
+
+*** Display inference results ***
+
+class              probability
+crazing              1.0000 <-- predicted
+inclusion            0.0000
+patches              0.0000
+pitted_surface       0.0000
+rolled-in_scale      0.0000
+scratches            0.0000
+sum of probabilities = 1.000 (should be close to 1)
+
+PREDICTION: crazing

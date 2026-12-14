@@ -1,3 +1,10 @@
 .venv/
 __pycache__/
 *.pyc
+training_history.json
+emu_work/
+emu_results*/
+board_results/
+dlac-out/
+work*/
+*.log
