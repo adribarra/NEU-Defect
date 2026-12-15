@@ -60,7 +60,7 @@ flowchart LR
 | `convert-pt-2-onnx.py`, `print-summary.py`, `verify_onnx.py` | ONNX export, model summary, ONNX/OpenVINO vs PyTorch check. |
 | `AGX5_Streaming_Ddrfree_Softmax.arch` | The tuned FPGA AI Suite architecture (see below). Keep this file name. |
 | `run_emulation.sh`, `compare_emulation.py`, `export_test_bins.py` | Emulation of the IP with the streaming pipe, comparison with PyTorch, export of all 360 test inputs to `data_test/`. |
-| `gen_ip.sh`, `resume_hw.sh`, `update-bitstream.sh` | Parameter ROM + IP generation (`gen_ip.sh`), the same after a fresh clone (`resume_hw.sh`), and the all-in-one flow including Quartus (`update-bitstream.sh`). |
+| `gen_ip.sh`, `update-bitstream.sh` | Parameter ROM + IP generation (`gen_ip.sh`), and the all-in-one flow including the Quartus compile (`update-bitstream.sh`, only for a machine that has both the FPGA AI Suite and Quartus). |
 | `build-agx5-neu/hw/` | Quartus project (from Arrow). The generated `coredla_ip/` is copied in here and is not committed. |
 | `agx5-platform-mod-dev-kit/` | Board demo: image to FP16, System Console script, post-processing, `run_board_samples.py`. |
 | `data/`, `data_test/`, `prepared/` | 18 samples, all 360 test inputs, the prepared arrays and `norm.json`. |
@@ -94,8 +94,8 @@ All commands in one place: [`lab_commands.txt`](lab_commands.txt).
    (`./build_runtime.sh -target_emulation`), then
    `./run_emulation.sh data/*.bin && python compare_emulation.py`. Running all 360 test images
    (`-o emu_results_test data_test/*.bin`) takes about an hour (about 10 s per image).
-6. **Generate the IP.** `./gen_ip.sh <path to build-agx5-neu/hw>` (or `./resume_hw.sh <path>` right after
-   a fresh clone, it also regenerates the OpenVINO IR).
+6. **Generate the IP.** `./gen_ip.sh <path to build-agx5-neu/hw>`. It needs `Defect-classifier.xml/.bin`,
+   which are not committed: after a fresh clone run the `ovc` command of step 3 first.
 7. **Compile in Quartus Pro.** Open `build-agx5-neu/hw/top.qpf` (or `quartus_sh --flow compile top`).
 8. **Program and run the board.** Program `output_files/top.sof`, then in
    `agx5-platform-mod-dev-kit`: `demo.bat ..\data\crazing_241.bmp` or `python run_board_samples.py`.
@@ -139,10 +139,14 @@ generated IP folder `AGX5_Streaming_Ddrfree_Softmax_AGX5`.
 - **`import openvino` must come first.** The CoreDLA `openvino` module fails with "Another python module
   imported before openvino loaded libstdc++" otherwise; `verify_onnx.py` imports it before anything else.
 - **`setupvars.sh` overwrites `$@`.** Sourcing the FPGA AI Suite and OpenVINO environment scripts inside
-  a shell script replaces its arguments. `resume_hw.sh` saves its argument before sourcing.
+  a shell script replaces its arguments (the destination folder given to `gen_ip.sh` came out as an
+  error message once). Source the environment in your shell, not inside the script, or save the
+  arguments first.
 - **`dla_create_ip --licensed`** prints "Overriding license check"; the Quartus compile still succeeded.
-- **Leftovers from Arrow's project that are not used:** `build-agx5-neu/hw/generate_sof.tcl` (targets an
-  Agilex 7 dev kit) and the `design_name` in `build-agx5-neu/.build.json`.
+- **Quartus project trimmed.** Arrow's Agilex 7 build-flow files (`generate_sof.tcl`, PLL-adjust and report
+  scripts, `.build.json`, `board.qsys.legacy`, ...) were removed from `build-agx5-neu/hw/` after checking
+  that nothing in the project referenced them. The compile that produced the results above was done
+  before this removal, so run one Quartus compile on your copy to confirm.
 - **Hold slack** is positive but small (+0.006 ns and +0.015 ns on two clocks). Timing was met, but
   compare new compiles against these numbers.
 

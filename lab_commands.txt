@@ -74,11 +74,9 @@ python compare_emulation.py --reference data_test/reference_outputs.json --resul
 
 6. WSL : generate parameter ROM and IP
 --------------------------------------
-chmod +x gen_ip.sh resume_hw.sh
+# needs Defect-classifier.xml/.bin: after a fresh clone run section 3 (ovc) first
+chmod +x gen_ip.sh
 ./gen_ip.sh /mnt/c/NEU-Defect/build-agx5-neu/hw 2>&1 | tee gen_ip.log
-
-# Same, right after a fresh clone (also runs ovc; sources the environment itself):
-./resume_hw.sh /mnt/c/NEU-Defect/build-agx5-neu/hw
 
 # Check on Windows that this exists:
 #   C:\NEU-Defect\build-agx5-neu\hw\coredla_ip\altera_ai_ip\verilog\AGX5_Streaming_Ddrfree_Softmax_AGX5
